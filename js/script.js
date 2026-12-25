@@ -149,10 +149,10 @@ function updateCountdown() {
   const distance = EVENT_DATE - now;
 
   document.querySelectorAll('.countdown-timer').forEach(timer => {
-    if (distance < 0) {
+    //if (distance < 0) {
       timer.innerHTML = `<div class="countdown-box" style="grid-column: span 4;"><div class="countdown-number" style="font-size:1.5rem;">L'événement a commencé !</div></div>`;
       return;
-    }
+    //}
 
     const days = Math.floor(distance / (1000 * 60 * 60 * 24));
     const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
