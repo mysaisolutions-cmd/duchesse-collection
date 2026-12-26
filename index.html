@@ -3,6 +3,7 @@
 
 <head>
   <meta charset="UTF-8">
+  <meta name="google-site-verification" content="QaIb7R9EB_KTNpOPcA9l4OYxWzM_jHIHLdbhr6VYuJQ" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Duchesse Collection — Parfums et cosmétiques de luxe au Cameroun</title>
   <meta name="description"
@@ -12,18 +13,17 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
   <link rel="icon" href="images/favicon.png" type="image/png">
 </head>
 
 <body>
-
   <!-- Marquee Banner -->
   <div class="marquee-banner">
     <div class="marquee-content">
-      🎁 Vente Privée Exclusive de la collection unique le 8 août à 14h au Carrousel Monté Ekounou à Yaoundé, Cameroun
-      &nbsp;&bull;&nbsp; 📱 Commandez directement sur WhatsApp au 237 681280823 &nbsp;&bull;&nbsp; 🎁 Vente Privée
-      Exclusive de la collection unique le 8 août à 14h au Carrousel Monté Ekounou à Yaoundé, Cameroun
+      🎁 Vente de la collection unique TOUS LES JOURS au Carrousel Montée Ekounou à Yaoundé, Cameroun
+      &nbsp;&bull;&nbsp; 📱 Commandez directement sur WhatsApp au 237 681280823 &nbsp;&bull;&nbsp;
+      🎁 Vente de la collection unique TOUS LES JOURS au Carrousel Montée Ekounou à Yaoundé, Cameroun
       &nbsp;&bull;&nbsp; 📱 Commandez directement sur WhatsApp au 237 681280823 &nbsp;&bull;&nbsp;
     </div>
   </div>
@@ -47,7 +47,7 @@
             <line x1="21" y1="21" x2="16.65" y2="16.65" />
           </svg>
           <input type="text" placeholder="Rechercher..."
-            onkeyup="if(event.key==='Enter'){window.location.href='boutique.html?search='+this.value}">
+            onkeyup="if(event.key==='Enter'){window.location.href='pages/boutique.html?search='+this.value}">
         </div>
         <button class="cart-btn" aria-label="Panier">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
@@ -190,14 +190,14 @@
         <img src="images/votre-image-vente-privee.webp" alt="Vente Privée">
         <div class="category-overlay">
           <h3>Vente Privée</h3>
-          <p>Une collection unique pour laisser le choix — 8 août à 14h au Carrousel Monté Ekounou</p>
+          <p>Une collection unique pour laisser le choix — Disponible de Lundi à Samedi au Carrousel Montée Ekounou</p>
           <span class="category-link">Réserver →</span>
         </div>
       </a>
     </div>
   </section>
 
-  <!-- Bestsellers — CORRIGÉ : conteneur vide, rempli par JS -->
+  <!-- Bestsellers -->
   <section class="section">
     <div class="section-header">
       <div class="section-label">Sélection</div>
@@ -215,29 +215,35 @@
   <section class="countdown-section">
     <div class="section-label">Vente Privée Exclusive</div>
     <h2 class="countdown-title">Duchesse Collection Private Sale</h2>
-    <p class="countdown-subtitle">8 août à 14h — Carrousel Monté Ekounou</p>
+    <p class="countdown-subtitle">Prochaine date à venir, annoncée prochainement — Carrousel Montée Ekounou</p>
     <div class="countdown-timer">
-      <div class="countdown-box">
-        <div class="countdown-number">00</div>
-        <div class="countdown-unit">Jours</div>
-      </div>
-      <div class="countdown-box">
-        <div class="countdown-number">00</div>
-        <div class="countdown-unit">Heures</div>
-      </div>
-      <div class="countdown-box">
-        <div class="countdown-number">00</div>
-        <div class="countdown-unit">Minutes</div>
-      </div>
-      <div class="countdown-box">
-        <div class="countdown-number">00</div>
-        <div class="countdown-unit">Secondes</div>
-      </div>
+      <h3 class="section-title" style="font-size:24px;max-width:600px;margin:0 auto 10px;">La date de la prochaine
+        vente privée sera communiquée prochainement. Sélectionnez vos parfums <em><a
+            href="/pages/parfums-de-collection.html">ici</a></em> et commandez les par WhatsApp.
+      </h3>
+      <!--
+        <div class="countdown-box">
+          <div class="countdown-number">00</div>
+          <div class="countdown-unit">Jours</div>
+        </div>
+        <div class="countdown-box">
+          <div class="countdown-number">00</div>
+          <div class="countdown-unit">Heures</div>
+        </div>
+        <div class="countdown-box">
+          <div class="countdown-number">00</div>
+          <div class="countdown-unit">Minutes</div>
+        </div>
+        <div class="countdown-box">
+          <div class="countdown-number">00</div>
+          <div class="countdown-unit">Secondes</div>
+        </div>
+        -->
     </div>
-    <a href="promotions.html" class="btn btn-primary">Découvrir l'Événement</a>
+    <a href="parfums-de-collection.html" class="btn btn-primary">Parcourir le catalogue</a>
   </section>
 
-  <!-- Nouveautés — CORRIGÉ : conteneur vide, rempli par JS -->
+  <!-- Nouveautés -->
   <section class="section section-alt">
     <div class="section-header">
       <div class="section-label">Nouveautés</div>
@@ -331,16 +337,19 @@
       </div>
       <div class="faq-item">
         <button class="faq-question">
-          Comment fonctionne la Vente Privée du 8 août ?
+          Comment fonctionne la prochaine ventre privée ?
           <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <line x1="12" y1="5" x2="12" y2="19" />
             <line x1="5" y1="12" x2="19" y2="12" />
           </svg>
         </button>
         <div class="faq-answer">
-          <p>La Vente Privée Duchesse Collection se tiendra le 8 août à 14h au Carrousel Monté Ekounou. Sur invitation
-            uniquement, vous bénéficierez de tarifs exclusifs, de conseils personnalisés et d'un accès en avant-première
-            à nos nouveautés. Contactez-nous sur WhatsApp pour obtenir votre invitation.</p>
+          <p>Elle se tiendra au Carrousel Monté Ekounou, à Yaoundé. La date sera annoncée prochainement. Sur invitation
+            uniquement,
+            vous bénéficierez de tarifs exclusifs, de conseils personnalisés et d’un accès en avant-première à nos
+            nouveautés.
+            Contactez-nous sur WhatsApp au <a href="https://wa.me/237681280823">237 681 280 823</a>pour être invitée.
+          </p>
         </div>
       </div>
       <div class="faq-item">
@@ -353,7 +362,7 @@
         </button>
         <div class="faq-answer">
           <p>Absolument. La Duchesse Collection s'engage sur l'authenticité de chaque fragrance. Nous travaillons
-            directement avec des fournisseurs certifiés et garantissons la qualité olfactive de tous nos produits.</p>
+            directly avec des fournisseurs certifiés et garantissons la qualité olfactive de tous nos produits.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -380,11 +389,12 @@
         <div class="logo">Duchesse <span>Collection</span></div>
         <p>Parfumerie de prestige à Yaoundé. Des fragrances d'exception pour révéler votre personnalité unique.</p>
         <div class="footer-socials">
-          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor">
+          <a href="https://web.facebook.com/profile.php?id=61592174523940" target="_blank" aria-label="Facebook"><svg
+              viewBox="0 0 24 24" fill="currentColor">
               <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
             </svg></a>
-          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="2">
+          <a href="https://www.instagram.com/duchessecollection/" target="_blank" aria-label="Instagram"><svg
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
               <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
               <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
@@ -426,9 +436,13 @@
         </div>
       </div>
     </div>
-    <div class="footer-bottom">
+    <div class="footer-bottom"
+      style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
       <p>© 2026 Duchesse Collection — Tous droits réservés. <a href="mentions-legales.html"
           style="color:rgba(255,255,255,0.4);">Mentions légales</a></p>
+      <p style="margin: 0;">Créé par <a href="https://www.mys-ai-solutions.site/" target="_blank"
+          rel="noopener noreferrer" style="color: #fbbf24; text-decoration: none; font-weight: 500;">Mysaisolutions</a>
+      </p>
     </div>
   </footer>
 
@@ -462,7 +476,7 @@
       </div>
     </div>
     <div class="cart-footer">
-      <div class="cart-total"><span>Articles</span><span id="cart-total">0</span></div>
+      <div class="cart-total"><span>Total</span><span id="cart-total">0 FCFA</span></div>
       <div class="cart-actions">
         <button class="btn btn-whatsapp" style="width:100%;" onclick="sendWhatsAppOrder()">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
@@ -475,8 +489,9 @@
     </div>
   </div>
 
-  <script src="produits.js"></script>
-  <script src="script.js"></script>
+  <script src="produits.js?v=2"></script>
+  <script src="script.js?v=2"></script>
+  <!-- <script src="script.js"></script> -->
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       renderProducts('bestsellers-grid', (p, i) => i < 3, true);
